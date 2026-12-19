@@ -74,7 +74,7 @@
           "background_templates": [
             "{{ if .RateLimits }}{{ if ge .FiveHourUsage 90 }}p:critical-bg{{ else if ge .FiveHourUsage 70 }}p:warning-bg{{ end }}{{ end }}"
           ],
-          "template": "{{ if .RateLimits }} 5h {{ .FiveHourUsage }}%{{ if gt .FiveHourResetsIn 0 }}  {{ with .FiveHourResetsIn }}{{ int .Hours }}:{{ printf \"%02d\" (mod (int .Minutes) 60) }}{{ end }}{{ end }} · 7d {{ .SevenDayUsage }}% {{ end }}"
+          "template": "{{ if .RateLimits }} 5h {{ .FiveHourUsage }}%{{ if gt .FiveHourResetsIn 0 }}  {{ date `15:04` (int64 .RateLimits.FiveHour.ResetsAt) }} - {{ with .FiveHourResetsIn }}{{ int .Hours }}:{{ printf \"%02d\" (mod (int .Minutes) 60) }}{{ end }}{{ end }} · 7d {{ .SevenDayUsage }}% {{ end }}"
         }
       ]
     }
