@@ -2,7 +2,7 @@
 # In the samples, resets_at is seconds from now; it becomes a real timestamp here.
 param([string]$Name = '*')
 
-$theme = Join-Path $PSScriptRoot 'statusline.omp.json'
+$theme = Join-Path $PSScriptRoot 'neon-dusk.omp.json'
 $now = [DateTimeOffset]::UtcNow.ToUnixTimeSeconds()
 
 $samples = Get-ChildItem (Join-Path $PSScriptRoot 'samples') -Filter *.json |

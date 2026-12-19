@@ -10,7 +10,7 @@ Needs Oh My Posh and a Nerd Font. In `~/.claude/settings.json`, with your own pa
 ```json
 "statusLine": {
   "type": "command",
-  "command": "C:/path/to/oh-my-posh.exe claude --config C:/path/to/statusline.omp.json"
+  "command": "C:/path/to/oh-my-posh.exe claude --config C:/path/to/neon-dusk.omp.json"
 }
 ```
 
